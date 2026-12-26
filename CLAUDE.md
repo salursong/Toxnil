@@ -17,17 +17,23 @@
 
 # This repository
 
-The TOXNIL Wellness website, stored as one archive: `toxnil_website_package.zip`. It contains a single `index.html`, a static page with inline CSS and Products, About and Contact sections. There are no scripts, dependencies, build step or automated tests.
+The TOXNIL Wellness website: a plain static site in `site/` with no dependencies, build step or automated tests.
 
-Preview it from the repository root, then open http://localhost:8000:
+- `site/index.html`: all the content, including the product panels
+- `site/styles.css`: the design
+- `site/config.js`: the public contact email and WhatsApp number for the enquiry form
+- `site/enquiry.js`: the enquiry form, which opens WhatsApp or email with the message filled in
+
+`toxnil_website_package.zip` is the original page, kept for reference. Do not edit it.
+
+Preview from the repository root, then open http://localhost:8000:
 
 ```sh
-unzip -o toxnil_website_package.zip -d /tmp/toxnil-site
-python3 -m http.server 8000 --directory /tmp/toxnil-site
+python3 -m http.server 8000 --directory site
 ```
 
-After editing `/tmp/toxnil-site/index.html`, check it in a browser, then update the archive from the repository root:
+Content rules:
 
-```sh
-zip -j toxnil_website_package.zip /tmp/toxnil-site/index.html
-```
+- Product facts come from the TOXNIL store (shop.toxnil.com) or from Satya. Mark anything unknown with `<span class="todo">` instead of guessing.
+- Make no claim to treat, cure or prevent a condition, and keep "Not for medicinal use" on the page.
+- The page carries a `noindex` tag while it is a draft. Remove it only when Satya approves going live.

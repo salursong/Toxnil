@@ -12,6 +12,19 @@
   document.getElementById("contact-missing").hidden = Boolean(whatsapp || email);
   form.hidden = !(whatsapp || email);
 
+  // Show the same details as plain links, for people who prefer not to use the form.
+  var direct = document.getElementById("contact-direct");
+  function addLink(label, href, text) {
+    var line = document.createElement("p");
+    var link = document.createElement("a");
+    link.href = href;
+    link.textContent = text;
+    line.append(label + ": ", link);
+    direct.append(line);
+  }
+  if (whatsapp) addLink("WhatsApp", "https://wa.me/" + whatsapp, "+" + whatsapp.replace(/^91(\d{5})(\d{5})$/, "91 $1 $2"));
+  if (email) addLink("Email", "mailto:" + email, email);
+
   // "Ask about this product" links choose that product in the form.
   document.querySelectorAll("[data-product]").forEach(function (link) {
     link.addEventListener("click", function () {

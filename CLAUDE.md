@@ -36,4 +36,5 @@ Content rules:
 
 - Product facts come from the TOXNIL store (shop.toxnil.com) or from Satya. Mark anything unknown with `<span class="todo">` instead of guessing.
 - Make no claim to treat, cure or prevent a condition, and keep "Not for medicinal use" on the page.
+- Four products (Men's Multivitamin, Vitamin D3 + K2, Joint Care, CoQ10) hold draft values. Check each against its test report, then remove its "test report awaited" tag. Do not go live before that.
 - The page carries a `noindex` tag while it is a draft. Remove it only when Satya approves going live.

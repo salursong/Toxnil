@@ -1,0 +1,5 @@
+# GitHub Pages is switched on for this repository. Keep the site copy out of it,
+# so that toxnil.com stays the only public copy.
+exclude:
+  - live-snapshot
+  - CLAUDE.md

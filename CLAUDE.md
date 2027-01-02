@@ -17,17 +17,15 @@
 
 # This repository
 
-The TOXNIL Wellness website, stored as one archive: `toxnil_website_package.zip`. It contains a single `index.html`, a static page with inline CSS and Products, About and Contact sections. There are no scripts, dependencies, build step or automated tests.
+A snapshot of the TOXNIL Wellness website, https://toxnil.com, in `live-snapshot/site/`. It is deployed output with minified JavaScript and CSS, not source. The React source is not in this repository. Read `live-snapshot/README.md` for what was removed and what is missing.
 
-Preview it from the repository root, then open http://localhost:8000:
+- Do not edit the snapshot as if it were source, and do not deploy it.
+- The live site is the Netlify project `toxnil-shop`. Its deploys are uploads and are not linked to this repository. The store is on Shopify at shop.toxnil.com.
+- This repository is public. Do not commit keys, tokens or personal details.
+- GitHub Pages is switched on. `_config.yml` keeps the snapshot out of it.
 
-```sh
-unzip -o toxnil_website_package.zip -d /tmp/toxnil-site
-python3 -m http.server 8000 --directory /tmp/toxnil-site
-```
-
-After editing `/tmp/toxnil-site/index.html`, check it in a browser, then update the archive from the repository root:
+There are no dependencies, build step or automated tests. Preview from the repository root, then open http://localhost:8000:
 
 ```sh
-zip -j toxnil_website_package.zip /tmp/toxnil-site/index.html
+python3 -m http.server 8000 --directory live-snapshot/site
 ```

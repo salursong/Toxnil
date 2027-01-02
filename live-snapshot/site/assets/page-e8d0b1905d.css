@@ -1,0 +1,36 @@
+@font-face{font-family:"Jost";font-style:normal;font-weight:100 900;font-display:swap;src:url(/assets/jost-latin-ext-312ef2b80c.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Jost";font-style:normal;font-weight:100 900;font-display:swap;src:url(/assets/jost-latin-7726a5cd6f.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Inter";font-style:normal;font-weight:100 900;font-display:swap;src:url(/assets/inter-latin-ext-8bfb02595f.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Inter";font-style:normal;font-weight:100 900;font-display:swap;src:url(/assets/inter-latin-7607354f1c.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+/* contrast: small text and dark-mode buttons to WCAG AA */
+.eyebrow,.soon,.offer b{color:#1c7440}.hero .eyebrow{color:#8fe0a8}
+@media (prefers-color-scheme:light){.nav-in .nav-link:hover,.nav-in .nav-link:focus-visible,.nav-in .nav-link[aria-expanded=true]{color:color-mix(in srgb,var(--nc) 78%,#000)}}
+@media (prefers-color-scheme:dark){.eyebrow,.soon,.offer b{color:#5cc27a}.btn-primary,.cart-btn,.flag,.p .btn,.tx-selbtn:hover,.tx-viewtoggle button.is-on{color:#06121e}.btn-primary:hover{background:#7bd394}.tx-stack-hint{color:#5cc27a}}
+.drawer:not(.is-open){visibility:hidden;transition:transform .3s cubic-bezier(.2,.8,.2,1),visibility 0s .3s}
+/* 44px touch targets on phones; negative margins keep the layout where it was */
+@media (max-width:760px){
+.icon-btn{width:44px;height:44px}.menu-btn{margin-left:-10px;margin-right:-2px}
+.header .logo,.cart-btn,.ing,.tab,.select select,.toggle,button.btn,a.btn,.tx-viewtoggle button,.empty .chip,.code-form input,#txbar select,#tx-consent button{min-height:44px}
+.cart-btn{justify-content:center}#txbar .txb-in{padding-block:2px}
+.tx-step button,.qty button,.qty-sm button,.tx-rev-rate button{width:44px;height:44px}
+.card-title button,.cx-all,.cx-guide{position:relative}
+.card-title button::after,.cx-all::after{content:"";position:absolute;inset:-12px 0}.cx-guide::after{content:"";position:absolute;inset:-11px 0 0}
+.foot-grid li button,.foot-grid li a{min-height:44px;display:inline-flex;align-items:center}.foot-grid ul:has(button){gap:0}
+.line-end .link,.code-on .link,.toast .link{padding:13px 4px;margin:-13px -4px}
+.label-claim summary{padding-block:11px;margin:0 0 -11px}
+.nav a{display:inline-block;padding:14px 4px;margin-block:-14px}
+.crumb a,.lead a,footer a,#tx-consent a{display:inline-block;padding:14px 5px;margin:-14px -5px}
+.foot-grid li a{padding:0;margin:0}
+main details summary{padding-block:9px;margin-block:-9px}.chips a{padding-block:9px}
+}
+/* cookie notice: keep page controls clear of it while it is open (--txc is its height) */
+html.tx-cookie .drawer{padding-bottom:var(--txc)}html.tx-cookie .tx-selbar{bottom:var(--txc)}
+#tx-consent :focus-visible{outline:2.5px solid #23874a;outline-offset:2px}
+@media (max-width:760px){html.tx-cookie body{padding-bottom:var(--txc)}html.tx-cookie .tx-wa{bottom:calc(var(--txc) + 12px)!important}html.tx-cookie body.has-selbar .tx-wa{bottom:calc(var(--txc) + 94px)!important}html.tx-cookie .overlay{padding-bottom:calc(var(--txc) + 8px)}html.tx-cookie .modal{max-height:calc(100vh - 24px - var(--txc))}
+html body #tx-consent{left:10px;right:10px;bottom:10px;padding:10px 14px;gap:8px;font-size:15px;line-height:1.4}html body #tx-consent p{flex-basis:100%}#tx-consent .tx-consent-btns{flex:1}#tx-consent button{flex:1}}
+.wm{display:block;height:25.5px;width:auto}@media(min-width:761px){.wm{height:30px}}
+@media(prefers-color-scheme:dark){.wm-a{fill:#fff}.wm-b{fill:#8fc4f5}.wm-g{fill:#b5e05e}}
+button,select,.btn,.link,.nav a,.nav-link,.mega-link b,.card-title,.concern-name,.concern-count,.cx-guide,.cx-all,.eyebrow,.concern-area,.price,.was,.pr,.p .t,.badge,.flag,.soon,.chip,.chips a,.chip-mini,.diet,.card-tags span,.flash-pill,.hero-tag,.line-title,.line-end,.sum-total,.foot-grid h3,.label-claim h3,.tx-rev-head h4,.tx-selsum b,summary,.cart-btn,.tab,.toggle,.tx-wa,.organic-list li{font-family:"Jost","Inter","Segoe UI",system-ui,sans-serif}
+.ing span,.tx-pack span,.tx-selsum small{font-family:"Inter","Segoe UI",system-ui,-apple-system,sans-serif}
+h1,h2,h3,h4,b,strong{font-weight:600}
+.nav a,.nav-in .nav-link,.eyebrow,.concern-area,.soon,.flag,.chip-mini,.card-tags span,.diet,.foot-grid h3,.label-claim h3,.flash-pill{font-weight:500}
